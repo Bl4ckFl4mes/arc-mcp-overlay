@@ -1,0 +1,5 @@
+*.kt
+build/
+vendor/
+.gradle/
+local.properties
